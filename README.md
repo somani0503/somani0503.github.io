@@ -1,6 +1,6 @@
 # Arnav Somani — Portfolio
 
-Personal website for Arnav Somani, an Information Sciences + Data Science student at the University of Illinois Urbana-Champaign.
+Personal website for Arnav Somani, a Data Science student at the University of Illinois Urbana-Champaign.
 
 It's a single static page (`index.html`) with no build step. It uses the UIUC palette and has scroll-reveal sections, an animated experience timeline, project demo videos and a downloadable Android app.
 
